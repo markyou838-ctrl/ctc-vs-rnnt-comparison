@@ -2,7 +2,7 @@
 
 A controlled comparison of a pretrained CTC model and a pretrained RNN-T model for English speech recognition, using greedy decoding.
 
-**Author:** Ahmed B. Jaafar
+**Muntadher sadoon kadhim
 
 ## Setup
 
@@ -32,7 +32,7 @@ A controlled comparison of a pretrained CTC model and a pretrained RNN-T model f
 ## Files
 
 - `CTC_vs_RNNT.ipynb`: the full experiment
-- `CTC_vs_RNNT_Report.docx`: the written report
+- `CTC_vs_RNNT_Report.pdf`: the written report
 
 ## How to run
 
